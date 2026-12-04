@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Support — Everwild</title>
+  <meta name="description" content="Studio notes and an optional Patreon link for Northwind Vellichor Studios. The Closed Playtest has concluded." />
+  <meta property="og:title" content="Support — Everwild" />
+  <meta property="og:description" content="The Closed Playtest has concluded. Optional Patreon. No ticket form or support email is published here." />
+  <meta property="og:image" content="/assets/everwild-icon-v3-512.png" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" href="/assets/everwild-icon-v3-32.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/site.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="/">
+      <img src="/assets/nvs-logo.jpg" alt="" width="32" height="32" />
+      Northwind Vellichor Studios
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="/">Everwild</a>
+      <a href="/news/">News</a>
+      <a href="/shop/">Shop</a>
+      <a href="/support/" aria-current="page">Support</a>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap">
+    <header>
+      <p class="eyebrow">Northwind Vellichor Studios</p>
+      <h1>Support</h1>
+      <p class="lede">The Closed Playtest has concluded. There is no ticket form or support email on this site.</p>
+    </header>
+
+    <section class="card" aria-labelledby="help-heading">
+      <h2 id="help-heading">Playtest status</h2>
+      <p>The Everwild Closed Playtest has concluded. Thank you to everyone who played! Development continues and we'll share news here.</p>
+      <p>The live realm is offline, and the launcher and game client are no longer offered for download. If you already have Northwind Launcher, it will show this same notice.</p>
+    </section>
+
+    <section class="card" aria-labelledby="patronage-heading">
+      <h2 id="patronage-heading">Support development</h2>
+      <p>Optional patronage through Patreon helps Northwind Vellichor Studios keep building. It is not required, and it does not unlock extra technical help.</p>
+      <div class="actions">
+        <a class="btn btn-ghost" href="https://www.patreon.com/c/NorthwindVellichorStudios" rel="noopener noreferrer" target="_blank">Support us on Patreon</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>© <span data-year></span> Northwind Vellichor Studios</div>
+    <div>
+      <a href="https://www.patreon.com/c/NorthwindVellichorStudios" rel="noopener noreferrer" target="_blank">Patreon</a>
+    </div>
+  </footer>
+  <script>
+    document.querySelectorAll("[data-year]").forEach((el) => { el.textContent = String(new Date().getFullYear()); });
+  </script>
+</body>
+</html>

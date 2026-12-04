@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>News — Everwild</title>
+  <meta name="description" content="Studio notes for Everwild. The Closed Playtest concluded on December 4, 2026." />
+  <meta property="og:title" content="News — Everwild" />
+  <meta property="og:description" content="The Everwild Closed Playtest has concluded. Thank you to everyone who played." />
+  <meta property="og:image" content="/assets/everwild-icon-v3-512.png" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" href="/assets/everwild-icon-v3-32.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/site.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="/">
+      <img src="/assets/nvs-logo.jpg" alt="" width="32" height="32" />
+      Northwind Vellichor Studios
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="/">Everwild</a>
+      <a href="/news/" aria-current="page">News</a>
+      <a href="/shop/">Shop</a>
+      <a href="/support/">Support</a>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap">
+    <header>
+      <p class="eyebrow">Studio notes</p>
+      <h1>News</h1>
+      <p class="lede">Official notes from Northwind Vellichor Studios.</p>
+    </header>
+
+    <article class="card">
+      <p class="eyebrow">December 4, 2026</p>
+      <h2>The Closed Playtest has concluded</h2>
+      <p>The Everwild Closed Playtest has concluded. Thank you to everyone who played! Development continues and we'll share news here.</p>
+      <p>The live playtest realm is offline. Northwind Launcher will show this same notice, and the game client is no longer offered for download.</p>
+    </article>
+
+    <article class="card">
+      <p class="eyebrow">November 5, 2026</p>
+      <h2>The game is now Everwild</h2>
+      <p>Northwind Vellichor Studios renamed the game from Project ICE to Everwild. The studio launcher is Northwind Launcher.</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div>© <span data-year></span> Northwind Vellichor Studios</div>
+    <div>
+      <a href="https://www.patreon.com/c/NorthwindVellichorStudios" rel="noopener noreferrer" target="_blank">Patreon</a>
+    </div>
+  </footer>
+  <script>
+    document.querySelectorAll("[data-year]").forEach((el) => { el.textContent = String(new Date().getFullYear()); });
+  </script>
+</body>
+</html>
