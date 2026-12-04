@@ -22,6 +22,22 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Decode image assets
+        run: |
+          python3 - << 'PY'
+          import base64, pathlib, sys
+          src = pathlib.Path("assets-b64")
+          dest = pathlib.Path("assets")
+          dest.mkdir(exist_ok=True)
+          if not src.is_dir():
+              print("no assets-b64 directory")
+              sys.exit(1)
+          for path in sorted(src.glob("*.b64")):
+              out = dest / path.name[:-4]
+              out.write_bytes(base64.b64decode(path.read_text()))
+              print(f"wrote {out} ({out.stat().st_size} bytes)")
+          PY
+          rm -rf assets-b64
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
