@@ -1,0 +1,16 @@
+{
+  "version": "2026.11.04-playtest",
+  "downloadUrl": "https://northwindvellichor.com/release/playtest-concluded",
+  "sha256": "88ded9fd22cd4eb08e2a87f5e9f034b7c277b5cf141450e9adcc6a7736ea7906",
+  "changelog": [
+    "The Everwild Closed Playtest has concluded.",
+    "Thank you to everyone who played!",
+    "Development continues and we'll share news here."
+  ],
+  "serverStatus": "offline",
+  "notes": "The Everwild Closed Playtest has concluded. Thank you to everyone who played! Development continues and we'll share news here.",
+  "announcement": {
+    "title": "Closed Playtest has concluded",
+    "body": "The Everwild Closed Playtest has concluded. Thank you to everyone who played! Development continues and we'll share news here."
+  }
+}
