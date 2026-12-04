@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Everwild — Northwind Vellichor Studios</title>
+  <meta name="description" content="Everwild is a fantasy MMORPG in development by Northwind Vellichor Studios. The Closed Playtest has concluded. Thank you to everyone who played." />
+  <meta property="og:title" content="Everwild — Northwind Vellichor Studios" />
+  <meta property="og:description" content="The Everwild Closed Playtest has concluded. Thank you to everyone who played. Development continues." />
+  <meta property="og:image" content="/assets/everwild-icon-v3-512.png" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" href="/assets/everwild-icon-v3-32.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/site.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="/">
+      <img src="/assets/nvs-logo.jpg" alt="" width="32" height="32" />
+      Northwind Vellichor Studios
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="/" aria-current="page">Everwild</a>
+      <a href="/news/">News</a>
+      <a href="/shop/">Shop</a>
+      <a href="/support/">Support</a>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap">
+    <header>
+      <p class="eyebrow">Northwind Vellichor Studios presents</p>
+      <div class="wordmark-row">
+        <img src="/assets/everwild-icon-v3-128.png" alt="" width="128" height="128" />
+        <h1 class="wordmark">Everwild</h1>
+      </div>
+      <p class="lede">A passion-project fantasy MMORPG with a large, living world to explore, class combat, and more.</p>
+      <div class="pill"><span class="dot" aria-hidden="true"></span> Closed Playtest has concluded</div>
+    </header>
+
+    <section class="card" aria-labelledby="notice-heading">
+      <h2 id="notice-heading">The Closed Playtest has concluded</h2>
+      <p>The Everwild Closed Playtest has concluded. Thank you to everyone who played! Development continues and we'll share news here.</p>
+      <div class="actions">
+        <a class="btn btn-ghost" href="/news/">Read the news</a>
+        <a class="btn btn-ghost" href="https://www.patreon.com/c/NorthwindVellichorStudios" rel="noopener noreferrer" target="_blank">Support us on Patreon</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>© <span data-year></span> Northwind Vellichor Studios</div>
+    <div>
+      <a href="https://www.patreon.com/c/NorthwindVellichorStudios" rel="noopener noreferrer" target="_blank">Patreon</a>
+    </div>
+  </footer>
+  <script>
+    document.querySelectorAll("[data-year]").forEach((el) => { el.textContent = String(new Date().getFullYear()); });
+  </script>
+</body>
+</html>
